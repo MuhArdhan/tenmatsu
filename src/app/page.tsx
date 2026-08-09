@@ -307,7 +307,7 @@ export default function Home() {
           </div>
 
           <div className="text-xs text-gray-400 font-light uppercase tracking-wider">
-            © {new Date().getFullYear()} Matchara. All rights reserved.
+            © {new Date().getFullYear()} Tenmatsu. All rights reserved.
           </div>
         </div>
       </footer>
